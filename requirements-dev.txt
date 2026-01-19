@@ -1,0 +1,6 @@
+black
+pre-commit
+pyyaml
+pytest
+pytest-cov
+openai

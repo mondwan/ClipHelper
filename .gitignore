@@ -1,0 +1,10 @@
+/.venv
+venv/
+__pycache__/
+*.py[cod]
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+
+local/
